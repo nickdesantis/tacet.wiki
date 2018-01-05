@@ -6,6 +6,7 @@ We're trying to bring up a _minimum_ viable product (MVP). This will use softwar
 ## Software
 The _fun_ math part. A Python program that will live on a computer and talk serial to the Arduino.
 ## Hardware
+[hw](/Hardware)
 Arduino Shield, Actuators and all Mechanical Design
 ## Firmware
 An Arduino sketch that will receive commands from the Software and actuate the vibration motors accordingly
