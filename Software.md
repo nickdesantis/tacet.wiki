@@ -1,7 +1,6 @@
-# Software
-## Signal Processing
+# Signal Processing
 ...Is a big topic.
-## Input
+# Input
 Audio files
-## Output
+# Output
 Serial comms to [Hardware](https://github.com/saberToothedLime/tacet/wiki/Hardware)
